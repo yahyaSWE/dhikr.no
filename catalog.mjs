@@ -46,10 +46,12 @@ export function serveCatalog(request, response, path, query) {
   switch (path) {
     case '/api/articles': {
       const search = query.get('search')?.toLowerCase() ?? '';
+      const limit = Number(query.get('limit'));
       value = articles.filter(article =>
         (!categoryId || String(article.categoryId) === categoryId) &&
         (!search || [article.title, article.excerpt].some(text => text?.toLowerCase().includes(search))),
       );
+      if (Number.isSafeInteger(limit) && limit > 0) value = value.slice(0, limit);
       break;
     }
     case '/api/categories-with-subcategories':
