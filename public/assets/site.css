@@ -365,15 +365,6 @@ main input[type="search"] {
   color: var(--muted-foreground);
 }
 
-.privacy-note {
-  margin-block-start: 1.75rem;
-  padding: 0.875rem 1rem;
-  border: 1px solid var(--source-border);
-  border-radius: var(--radius);
-  background: var(--source-surface);
-  color: var(--source-ink);
-}
-
 .privacy-page section {
   margin-block-start: 2rem;
   padding-block-start: 1.25rem;
