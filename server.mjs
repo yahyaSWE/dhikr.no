@@ -76,6 +76,9 @@ const server = createServer(async (request, response) => {
     if (path === '/site-config.js') {
       return reply(request, response, 200, siteConfig(), mimeTypes['.js']);
     }
+    if (path === '/personvern' || path === '/personvern/') {
+      return await serveFile(request, response, '/personvern.html');
+    }
     if (path === '/favicon.png' || path === '/index.html' || /^\/(?:assets|fonts|objects\/uploads)\//.test(path)) {
       return await serveFile(request, response, path);
     }

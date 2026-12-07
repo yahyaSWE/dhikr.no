@@ -27,6 +27,7 @@ await writeFile(new URL('config.json', output), JSON.stringify({
   version: 3,
   routes: [
     { src: '^/api/([a-z0-9/-]+)$', dest: '/_catalog?__catalog_path=$1' },
+    { src: '^/personvern/?$', dest: '/personvern.html' },
     { src: '^/(?:|artiklar/?|om-oss/?|(?:artikel|kategori)/[^/]+/?)$', dest: '/index.html' },
     { handle: 'filesystem' },
   ],

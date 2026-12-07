@@ -319,3 +319,79 @@ main input[type="search"] {
     animation: none;
   }
 }
+
+.privacy-header {
+  border-block-end: 1px solid var(--border);
+  padding: 0.75rem max(1.25rem, calc((100% - 70rem) / 2));
+}
+
+.privacy-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--primary);
+  font: 700 1.25rem var(--font-amiri);
+}
+
+.privacy-page {
+  max-inline-size: 46rem;
+  margin-inline: auto;
+  padding: clamp(2.5rem, 7vw, 5rem) 1.25rem 4rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.privacy-page h1,
+.privacy-page h2 {
+  color: var(--primary);
+  font-family: var(--font-amiri);
+  font-weight: 700;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.privacy-page h1 {
+  font-size: clamp(2.25rem, 5vw, 3.25rem);
+}
+
+.privacy-page h2 {
+  margin-block-end: 0.5rem;
+  font-size: 1.625rem;
+}
+
+.privacy-intro {
+  margin-block-start: 1rem;
+  font-size: 1.125rem;
+  color: var(--muted-foreground);
+}
+
+.privacy-note {
+  margin-block-start: 1.75rem;
+  padding: 0.875rem 1rem;
+  border: 1px solid var(--source-border);
+  border-radius: var(--radius);
+  background: var(--source-surface);
+  color: var(--source-ink);
+}
+
+.privacy-page section {
+  margin-block-start: 2rem;
+  padding-block-start: 1.25rem;
+  border-block-start: 1px solid var(--border);
+}
+
+.privacy-page section p + p {
+  margin-block-start: 0.75rem;
+}
+
+.privacy-page a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.privacy-page a:focus-visible,
+.privacy-home:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 3px;
+}
